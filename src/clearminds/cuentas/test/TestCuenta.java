@@ -11,9 +11,9 @@ public class TestCuenta {
 		Cuenta cuenta1 = new Cuenta("03476");
 		cuenta1.setSaldo(675);
 		
-		Cuenta cuenta2 = new Cuenta("03476", "C", 98);
+		Cuenta cuenta2 = new Cuenta("03477", "C", 98);
 		
-		Cuenta cuenta3 = new Cuenta("03476");
+		Cuenta cuenta3 = new Cuenta("03478");
 		cuenta3.setTipo("C");
 		
 		
@@ -44,8 +44,14 @@ public class TestCuenta {
 		
 		
 		
+		// Reto: Cree tres cuentas adicionales		
+		Cuenta cuenta4 = new Cuenta("00122");
+		Cuenta cuenta5 = new Cuenta("00123", "K", 77); 
+		Cuenta cuenta6 = new Cuenta("00124", "P", 88);
 		
-		
+		cuenta4.imprimirConMiEstilo();
+		cuenta5.imprimirConMiEstilo();
+		cuenta6.imprimirConMiEstilo();
 		
 		
 

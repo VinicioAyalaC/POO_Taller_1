@@ -43,7 +43,7 @@ public class Cuenta {
 		System.out.println("Numero de Cuenta: " + id);
 		System.out.println("Tipo:             " + tipo);
 		System.out.println("Saldo:            " + saldo);
-		System.out.println("******************************");		
+		System.out.println("******************************\n");		
 	}
 	
 	
@@ -52,7 +52,7 @@ public class Cuenta {
 		System.out.println("---Numero de Cuenta: " + id);
 		System.out.println("---Tipo:             " + tipo);
 		System.out.println("---Saldo:            " + saldo);
-		System.out.println("------ x ---- x --- x ---- x ------");
+		System.out.println("------ x ---- x --- x ---- x ------\n");
 	}
 	
 
